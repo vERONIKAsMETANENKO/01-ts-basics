@@ -1,17 +1,13 @@
 interface Product {
   readonly id: number;
-  name: string;
-  price: number;
-  inStock: boolean;
+  title: string;
   description?: string;
 }
 
 const product: Product = {
-  id: 7,
-  name: 'USB-C hub',
-  description: 'Seven ports in one compact adapter',
-  price: 1299,
-  inStock: true,
+  id: 1,
+  title: 'Tablet',
+  description: 'Compact and fast',
 };
 
-console.log(product);
+console.log(`Product: ${JSON.stringify(product)}`);

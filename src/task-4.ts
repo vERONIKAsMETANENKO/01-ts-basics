@@ -1,10 +1,10 @@
 function printUserInfo(name: string, age: number, email?: string): void {
+  console.log('Name:', name);
+  console.log('Age:', age);
   if (email) {
-    console.log(`${name}, ${age} years old, email: ${email}`);
-  } else {
-    console.log(`${name}, ${age} years old`);
+    console.log('Email:', email);
   }
 }
 
-printUserInfo('Alex', 25);
-printUserInfo('Maria', 30, 'maria@example.com');
+printUserInfo('Alice', 30);
+printUserInfo('Bob', 25, 'bob@mail.com');

@@ -6,10 +6,11 @@ interface Post {
   body: string;
 }
 
-function fetchPosts(): Promise<Post[]> {
-  return axios
-    .get<Post[]>('https://jsonplaceholder.typicode.com/posts')
-    .then((response) => response.data);
+async function fetchPosts(): Promise<Post[]> {
+  const response = await axios.get<Post[]>(
+    'https://jsonplaceholder.typicode.com/posts',
+  );
+  return response.data;
 }
 
 fetchPosts().then((posts) => {

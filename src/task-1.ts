@@ -1,5 +1,7 @@
-const username: string = 'Olena';
-const age: number = 31;
-const isStudent: boolean = false;
+const name: string = 'Alice';
+const age: number = 30;
+const isOnline: boolean = true;
 
-console.log(username, age, isStudent);
+console.log(`Name: ${name}`);
+console.log(`Age: ${age}`);
+console.log(`Online: ${isOnline}`);
